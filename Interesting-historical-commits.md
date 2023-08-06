@@ -5,3 +5,4 @@
 5. 98688c80dd711533137c9cefdaec93979d1abade - First (primitive) enemy.
 6. 612e858c1648a9e41d6da00ec3f476ef6432d4de - Started using coroutines allowing enemy to have more complex shooting pattern.
 7. 7b7fa5ab41e2ac89171257f067c71e87b9fc29c4 - Enemy moves by itself for the first time.
+8. 405779b07bbf1a915a5a27a00998e8bdeb754abc - First boss finished.
