@@ -3,3 +3,4 @@
 3. 615007ba9547f2358703147c7cc1d6ae46e63df9 - Tripple shot. Last commit without a div pool. Performance problems.
 4. 0a3ef006c7e3dc2d0b44ea51a484e3eb2525381b - First commit with sprite pool. Better performance.
 5. 98688c80dd711533137c9cefdaec93979d1abade - First (primitive) enemy.
+6. 612e858c1648a9e41d6da00ec3f476ef6432d4de - Started using coroutines allowing enemy to have more complex shooting pattern.
